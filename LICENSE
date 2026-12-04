@@ -1,0 +1,102 @@
+LICENCE D'UTILISATION DE REZOLINK
+Version 1.0 - décembre 2026
+
+Copyright (c) 2026 Hassane Samandoulgou. Tous droits réservés.
+
+Rezolink (le « Logiciel ») est un logiciel propriétaire distribué gratuitement. Il n'est
+pas open source. En installant ou en utilisant le Logiciel, vous acceptez la présente
+licence. Si vous ne l'acceptez pas, n'installez pas le Logiciel.
+
+1. CE QUI EST PERMIS
+
+   Gratuitement, sans limite de durée ni de nombre d'appareils, vous pouvez :
+   a) installer et utiliser le Logiciel, à titre personnel, éducatif ou professionnel,
+      notamment dans les écoles, centres de formation et associations ;
+   b) copier les fichiers d'installation officiels, SANS LES MODIFIER, pour installer le
+      Logiciel sur les appareils de votre établissement, de vos élèves ou de vos
+      collègues (clé USB, partage local), sans rien leur faire payer.
+
+   Les fichiers d'installation officiels sont ceux publiés par l'auteur sur
+   https://github.com/SamKader/rezolink/releases. Leurs empreintes SHA-256 y sont publiées.
+
+2. CE QUI EST INTERDIT
+
+   Sans l'accord écrit préalable de l'auteur, il est interdit :
+   a) de vendre, louer, prêter contre rémunération ou facturer le Logiciel, y compris
+      comme partie d'un produit ou d'un service payant ;
+   b) de le publier ou de le redistribuer en dehors du cas prévu à l'article 1 b), par
+      exemple sur un autre site, un magasin d'applications ou un dépôt de fichiers ;
+   c) de le modifier, de le traduire, de l'adapter ou d'en créer des œuvres dérivées ;
+   d) de le décompiler, de le désassembler ou d'en reconstituer le code source, sauf
+      dans les cas où la loi applicable l'autorise expressément malgré cette interdiction ;
+   e) de retirer ou de modifier les mentions de droit d'auteur, le nom ou le logo ;
+   f) d'utiliser le nom « Rezolink » ou son logo pour désigner un autre logiciel.
+
+3. COMPOSANTS TIERS
+
+   Le Logiciel contient des composants de tiers (Flutter, bibliothèques Dart et Rust,
+   polices de caractères) distribués sous leurs propres licences libres. Ces licences
+   s'appliquent à ces composants et sont consultables dans le Logiciel, menu
+   « À propos » > « Licences ». La présente licence ne les restreint pas.
+
+4. PROPRIÉTÉ
+
+   Le Logiciel est concédé sous licence, il n'est pas vendu. L'auteur reste seul
+   titulaire de tous les droits sur le Logiciel, son code, son nom et son logo.
+   Les données que vous créez avec le Logiciel (espaces, messages, fichiers, devoirs)
+   vous appartiennent ; elles restent sur vos appareils.
+
+5. ABSENCE DE GARANTIE
+
+   Le Logiciel est fourni « tel quel », sans garantie d'aucune sorte, expresse ou
+   implicite, notamment de bon fonctionnement, d'adéquation à un usage particulier ou
+   d'absence d'erreurs. Faites des sauvegardes de vos espaces (Réglages > Exporter).
+
+6. LIMITATION DE RESPONSABILITÉ
+
+   Dans toute la mesure permise par la loi, l'auteur ne pourra être tenu responsable
+   d'aucun dommage, direct ou indirect, résultant de l'utilisation ou de l'impossibilité
+   d'utiliser le Logiciel, notamment la perte de données.
+
+7. FIN DE LA LICENCE
+
+   La licence prend fin automatiquement si vous ne respectez pas l'une de ses
+   conditions. Vous devez alors cesser d'utiliser le Logiciel et en supprimer les copies.
+
+8. CONTACT
+
+   Pour toute demande d'autorisation (redistribution, usage commercial, partenariat) :
+   https://github.com/SamKader/rezolink/issues
+
+------------------------------------------------------------------------------------------
+
+REZOLINK LICENSE (English translation - the French version above prevails)
+
+Copyright (c) 2026 Hassane Samandoulgou. All rights reserved.
+
+Rezolink is proprietary software distributed free of charge. It is not open source.
+
+1. You may, free of charge: install and use Rezolink for personal, educational or
+   professional purposes, on any number of devices; and copy the official, UNMODIFIED
+   installers to install it on the devices of your school or organization, its students
+   or colleagues, without charging them. Official installers are those published at
+   https://github.com/SamKader/rezolink/releases.
+
+2. Without the author's prior written permission, you may not: sell, rent or charge for
+   Rezolink, including as part of a paid product or service; publish or redistribute it
+   outside the case above; modify, translate or create derivative works; decompile,
+   disassemble or reverse engineer it, except where applicable law expressly allows it;
+   remove copyright notices, the name or the logo; or use the name "Rezolink" or its
+   logo for other software.
+
+3. Third-party components keep their own open-source licenses, listed in the app
+   (About > Licenses).
+
+4. Rezolink is licensed, not sold. Data you create with it belongs to you.
+
+5. Rezolink is provided "as is", without warranty of any kind. To the extent permitted
+   by law, the author is not liable for any damage, including data loss.
+
+6. This license ends automatically if you breach it.
+
+Contact: https://github.com/SamKader/rezolink/issues
