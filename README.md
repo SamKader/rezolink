@@ -33,15 +33,13 @@ Dans beaucoup de salles de classe, Internet est absent, lent ou trop cher. Rezol
 - Fonctionne aussi avec le **point d'accès Wi-Fi partagé par le PC**, quand la salle n'a pas de routeur.
 - Interface en **français** et en **anglais**.
 
-<!-- VIDÉO : quand la vidéo est en ligne sur YouTube, remplacez les deux VIDEO_ID par
-l'identifiant de la vidéo (la partie après « watch?v= » dans son adresse), puis supprimez
-la première et la dernière ligne de ce bloc (celles qui contiennent les chevrons).
+
 
 ## Vidéo de présentation
 
-[![Regarder la présentation de Rezolink sur YouTube](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Regarder la présentation de Rezolink sur YouTube](https://img.youtube.com/vi/fi2gBHNVq-A/maxresdefault.jpg)](https://www.youtube.com/watch?v=fi2gBHNVq-A)
 
-FIN DU BLOC VIDÉO -->
+
 
 ## Installation
 
